@@ -1,0 +1,75 @@
+<!---  Design and develop a responsive web page for your CV using multiple column 
+layouts having video background. You can make the use of bootstrap as well 
+as jQuery. -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Video CV</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <!-- Video Background -->
+    <div class="video-container">
+        <video autoplay muted loop playsinline id="bg-video">
+            <source src="92680-637275034_medium.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container cv-content my-5 p-4">
+        <header class="text-center mb-5">
+            <h1 class="display-4">Sanavi Rahane</h1>
+            <p class="lead">Computer Engineering Student</p>
+        </header>
+
+        <div class="row">
+            <!-- Left Column: Personal Info & Skills -->
+            <div class="col-md-4 border-end">
+                <h3>Contact</h3>
+                <p>Email: sanavi@email.com</p>
+                <hr>
+                <h3>Skills</h3>
+                <ul>
+                    <li>MERN Stack</li>
+                    <li>Python & Django</li>
+                    <li>IoT & Embedded Systems</li>
+                </ul>
+            </div>
+
+            <!-- Right Column: Experience & Projects -->
+            <div class="col-md-8">
+                <h3>Projects</h3>
+                <div class="project-item mb-3">
+                    <h5>AgroSense 2.0</h5>
+                    <p>IoT-based smart agriculture system for irrigation and crop health.</p>
+                </div>
+                <div class="project-item mb-3">
+                    <h5>AI Insurance System</h5>
+                    <p>Risk score calculation and document loophole detection.</p>
+                </div>
+                <hr>
+                <h3>Education</h3>
+                <p>B.E. in Computer Engineering - Semester 6</p>
+            </div>
+        </div>
+    </div>
+
+   <!-- jQuery library load ho rahi hai -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script>
+    $(document).ready(function() {
+        // Page load hote hi CV thoda smooth dikhega
+        $('.cv-content').css('opacity', 0).animate({ opacity: 1 }, 1000);
+    });
+    </script>
+</body>
+</html>
